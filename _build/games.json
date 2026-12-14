@@ -228,7 +228,7 @@
         "items": [
           ["check", "No ads", "Nothing interrupts the game."],
           ["smile", "No violence", "Monsters turn into candy."],
-          ["shield", "Parent gate", "An adult must verify before any purchase."],
+          ["shield", "Parent gate", "The parent area opens only after an adult check."],
           ["award", "Parent report", "Skill map, weak topics and weekly play time."]
         ],
         "note": "Two games are fully open; the others start with 3 open levels. One Full Version purchase unlocks everything, no subscription. Coins are earned by playing and only unlock avatars and themes."
@@ -351,6 +351,186 @@
           ["volume", "Listen and find", "Hear numbers spoken in English and pick the right one."],
           ["plus", "Simple sums", "Easy addition questions made for young learners."],
           ["clock", "Beat the clock", "Race against time and try to win the game."]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nuppiland",
+    "folder": "Nuppiland",
+    "name": "Nuppiland",
+    "title": "Nuppiland: Kids Learning Games",
+    "package": "com.nuppiland.kids",
+    "live": false,
+    "genre": "3D learning games for kids",
+    "theme": {
+      "accent": "#2a7de1",
+      "soft": "#e6f1ff",
+      "grad": "radial-gradient(120% 95% at 50% 0%, #9fd0ff 0%, #3d8fe8 50%, #1a4a9a 100%)",
+      "cta": "linear-gradient(120deg, #1a4a9a 0%, #3d8fe8 55%, #9fd0ff 100%)"
+    },
+    "short": "A colorful 3D world where kids aged 6-12 learn through play. No ads, no purchases, no accounts.",
+    "tagline": "Learn and explore in a 3D world made for kids.",
+    "intro": "Nuppiland is a 3D learning world for children aged 6 to 12. Kids explore, play and practice at their own pace, while parents have their own protected area.",
+    "chips": [
+      [
+        "smartphone",
+        "Android"
+      ],
+      [
+        "users",
+        "For kids 6-12"
+      ],
+      [
+        "shield",
+        "Parent gate"
+      ]
+    ],
+    "sections": [
+      {
+        "type": "perks",
+        "kicker": "Safe for families",
+        "title": "Made with parents in mind",
+        "items": [
+          [
+            "users",
+            "For ages 6-12",
+            "Content and text written for young learners."
+          ],
+          [
+            "shield",
+            "Parent gate",
+            "The parent area opens only after an adult check."
+          ],
+          [
+            "smile",
+            "No violence",
+            "Friendly characters and a gentle world."
+          ],
+          [
+            "award",
+            "Free to start",
+            "Free to play, with no ads and no in-app purchases."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "loot-ants",
+    "folder": "LootAnts",
+    "name": "Loot Ants",
+    "title": "Loot Ants: Ant Colony Raid",
+    "package": "com.fungames.antcolony.lootants",
+    "live": false,
+    "genre": "Ant colony strategy game",
+    "theme": {
+      "accent": "#a2561a",
+      "soft": "#fdeedd",
+      "grad": "radial-gradient(120% 95% at 50% 0%, #ffc27a 0%, #d9792b 50%, #6b3410 100%)",
+      "cta": "linear-gradient(120deg, #6b3410 0%, #c46a22 55%, #ffc27a 100%)"
+    },
+    "short": "Dig tunnels, place guards and raid offline ant colonies, then haul the loot back to your own nest.",
+    "tagline": "Dig deep. Guard your nest. Raid the colonies.",
+    "intro": "Build an ant colony in a side-view nest. Dig tunnels with your finger, hatch guards from eggs to defend your food, then sneak into other colonies, grab their loot and carry it back out.",
+    "chips": [
+      [
+        "smartphone",
+        "Android"
+      ],
+      [
+        "target",
+        "Strategy"
+      ],
+      [
+        "users",
+        "Ages 13+"
+      ]
+    ],
+    "sections": [
+      {
+        "type": "steps",
+        "kicker": "How to play",
+        "title": "Dig, guard, raid",
+        "items": [
+          [
+            "Dig",
+            "Drag your finger to dig tunnels and grow your colony."
+          ],
+          [
+            "Guard",
+            "Hatch eggs into guards and place them to protect your food."
+          ],
+          [
+            "Raid",
+            "Break into offline colonies and look for their food."
+          ],
+          [
+            "Haul",
+            "Carry the loot back out before the guards catch you."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "egg-basket",
+    "folder": "EggBasket",
+    "name": "Egg Basket",
+    "title": "Egg Basket: Egg Drop Puzzle",
+    "package": "com.fungames.eggdrop.eggbasket",
+    "live": false,
+    "genre": "Physics puzzle game",
+    "theme": {
+      "accent": "#d9822b",
+      "soft": "#fff1de",
+      "grad": "radial-gradient(120% 95% at 50% 0%, #ffd88a 0%, #f0a43a 50%, #a8591a 100%)",
+      "cta": "linear-gradient(120deg, #a8591a 0%, #e58f2e 55%, #ffd88a 100%)"
+    },
+    "short": "Drop the egg into the basket without breaking it. Place boards, trampolines, pillows and springs across 200 levels.",
+    "tagline": "Save the egg. Fill the basket.",
+    "intro": "Every level is a small physics puzzle: place boards, trampolines, pillows, springs and wind pieces, then press Drop and watch the egg land softly in the basket. 200 levels, each with its own idea.",
+    "chips": [
+      [
+        "smartphone",
+        "Android"
+      ],
+      [
+        "layers",
+        "200 levels"
+      ],
+      [
+        "users",
+        "For kids 6-12"
+      ]
+    ],
+    "sections": [
+      {
+        "type": "features",
+        "cols": 2,
+        "kicker": "How it works",
+        "title": "Place, drop, land",
+        "items": [
+          [
+            "layers",
+            "Place pieces",
+            "Boards, trampolines, pillows, springs and wind help the egg on its way."
+          ],
+          [
+            "target",
+            "Land it safely",
+            "Get the egg into the basket without cracking it."
+          ],
+          [
+            "eye",
+            "Think it through",
+            "Every one of the 200 levels is a new idea."
+          ],
+          [
+            "shield",
+            "Family friendly",
+            "Made for kids 6-12. Free, with no ads, no purchases and no data collected."
+          ]
         ]
       }
     ]
