@@ -534,5 +534,67 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "stick-hut",
+    "folder": "StickHut",
+    "name": "Stick Hut",
+    "title": "Stick Hut: Stickman Fight",
+    "package": "com.fungames.stickhut",
+    "live": false,
+    "genre": "Stickman battle game",
+    "theme": {
+      "accent": "#2f7fd0",
+      "soft": "#e6f1fd",
+      "grad": "radial-gradient(120% 95% at 50% 0%, #a9d8ff 0%, #3f93e0 50%, #1c4a80 100%)",
+      "cta": "linear-gradient(120deg, #1c4a80 0%, #2f7fd0 55%, #a9d8ff 100%)"
+    },
+    "short": "Lead a stickman army, build your village and break the enemy hut in 50 battles.",
+    "tagline": "Build the village. Lead the stick army.",
+    "intro": "A stickman war game where the village is your weapon. Send workers for gold, raise barracks, towers and a forge, then attack together and bring down the enemy hut before yours falls.",
+    "chips": [
+      [
+        "smartphone",
+        "Android"
+      ],
+      [
+        "layers",
+        "50 levels"
+      ],
+      [
+        "users",
+        "Ages 13+"
+      ]
+    ],
+    "sections": [
+      {
+        "type": "features",
+        "cols": 2,
+        "kicker": "How it works",
+        "title": "Build, train, attack",
+        "items": [
+          [
+            "layers",
+            "Build your village",
+            "Workers dig gold; gold becomes barracks, archery ranges, towers and a forge."
+          ],
+          [
+            "target",
+            "Attack together",
+            "Hold the line, let the crowd grow, then give the order to charge."
+          ],
+          [
+            "eye",
+            "Pick the right troops",
+            "26 troops and war machines, each strong against some enemies and weak to others."
+          ],
+          [
+            "shield",
+            "Play your way",
+            "50 levels, endless mode, a daily battle and two-player battles with a nearby phone. Ads and purchases are optional."
+          ]
+        ]
+      }
+    ]
   }
 ]
